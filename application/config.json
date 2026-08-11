@@ -1,0 +1,46 @@
+{
+  "version": "0.0.1",
+  "de": {
+    "description": "Zentrale Konfigurationsdatei für die Polarisation-Anwendung. Stellt Konstanten und Standardwerte für die gesamte Anwendung bereit.",
+    "application": {
+      "name": "LabX UI",
+      "author": "C. Kessler"
+    },
+    "debug": {
+      "level_default": "info"
+    },
+    "ui": {
+      "theme": "dark",
+      "status_led": {
+        "connected": "#00ff00",
+        "disconnected": "#ff0b03",
+        "connecting": "#ffc800",
+        "inactive": "#808080"
+      },
+      "colors": {
+        "green": "green",
+        "red": "red",
+        "orange": "orange",
+        "blue": "blue"
+      }
+    },
+    "messages": {
+      "app_init": "Anwendung wird initialisiert...",
+      "device_not_connected": "Nicht verbunden..",
+      "device_please_connect": "Bitte Gerät anschließen.",
+      "device_ports_missing": "Keine Ports gefunden.",
+      "connected": "Verbunden mit {}. Bereit für Messungen.",
+      "measurement_running": "Messung läuft...",
+      "measurement_stopped": "Messung gestoppt.",
+      "measurement_ended": "Messung beendet. Bereit zum Speichern oder für eine neue Messung.",
+      "settings_applied": "Einstellungen erfolgreich angewendet.",
+      "data_saved": "Daten gespeichert in {}",
+      "no_data": "Es sind keine Messdaten zum Speichern verfügbar.",
+      "unsaved_data": "Sie haben ungespeicherte Messdaten. Möchten Sie diese verwerfen und eine neue Messung starten?",
+      "unsaved_data_end": "Sie haben ungespeicherte Messdaten. Möchten Sie diese verwerfen, bevor Sie die Applikation beenden?",
+      "connection_failed": "Verbindung zum Gerät fehlgeschlagen. Anwendung wird beendet.",
+      "auto_save_enabled": "Automatisches Speichern ist aktiviert. Messdaten werden automatisch gespeichert, wenn die Messung endet.",
+      "auto_save_disabled": "Automatisches Speichern ist deaktiviert. Sie müssen die Messdaten manuell speichern."
+    }
+  }
+}
